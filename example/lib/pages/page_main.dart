@@ -16,24 +16,24 @@ class HomePage extends StatelessWidget {
           ElevatedButton(
             onPressed: () {
               showSimpleNotification(
-                Text('this is a message from simple notification'),
+                const Text('this is a message from simple notification'),
                 background: Colors.green,
               );
             },
-            child: Text(
+            child: const Text(
               'Auto Dismiss Notification',
             ),
           ),
           ElevatedButton(
             onPressed: () {
               showSimpleNotification(
-                Text('you got a simple message'),
+                const Text('you got a simple message'),
                 trailing: Builder(builder: (context) {
                   return TextButton(
                       onPressed: () {
                         OverlaySupportEntry.of(context)!.dismiss();
                       },
-                      child: Text('Dismiss',
+                      child: const Text('Dismiss',
                           style: TextStyle(color: Colors.amber)));
                 }),
                 background: Colors.green,
@@ -41,13 +41,13 @@ class HomePage extends StatelessWidget {
                 slideDismissDirection: DismissDirection.up,
               );
             },
-            child: Text('Fixed Notification'),
+            child: const Text('Fixed Notification'),
           ),
           ElevatedButton(
-            child: Text('Bottom Notification'),
+            child: const Text('Bottom Notification'),
             onPressed: () {
               showSimpleNotification(
-                Text('Hello'),
+                const Text('Hello'),
                 position: NotificationPosition.bottom,
                 slideDismissDirection: DismissDirection.down,
               );
@@ -65,9 +65,9 @@ class HomePage extends StatelessWidget {
                     toast('you checked this message');
                   },
                 );
-              }, duration: Duration(milliseconds: 4000));
+              }, duration: const Duration(milliseconds: 4000));
             },
-            child: Text('custom message notification'),
+            child: const Text('custom message notification'),
           ),
           ElevatedButton(
             onPressed: () async {
@@ -84,11 +84,11 @@ class HomePage extends StatelessWidget {
                     },
                   );
                 },
-                    duration: Duration(milliseconds: 4000),
+                    duration: const Duration(milliseconds: 4000),
                     key: const ValueKey('message'));
               }
             },
-            child: Text('message sequence'),
+            child: const Text('message sequence'),
           ),
         ]),
         _Section(title: 'toast', children: [
@@ -96,7 +96,7 @@ class HomePage extends StatelessWidget {
             onPressed: () {
               toast('this is a message from toast');
             },
-            child: Text('toast'),
+            child: const Text('toast'),
           )
         ]),
         _Section(title: 'custom', children: [
@@ -110,17 +110,17 @@ class HomePage extends StatelessWidget {
                     child: IosStyleToast(),
                   ),
                 );
-              }, key: ValueKey('hello'));
+              }, key: const ValueKey('hello'));
             },
-            child: Text('show iOS Style Dialog'),
+            child: const Text('show iOS Style Dialog'),
           ),
           ElevatedButton(
             onPressed: () {
               showOverlay((context, t) {
                 return CustomAnimationToast(value: t);
-              }, key: ValueKey('hello'), curve: Curves.decelerate);
+              }, key: const ValueKey('hello'), curve: Curves.decelerate);
             },
-            child: Text('show custom animation overlay'),
+            child: const Text('show custom animation overlay'),
           ),
           ElevatedButton(
             onPressed: () {
@@ -145,7 +145,7 @@ class HomePage extends StatelessWidget {
                 );
               }, duration: Duration.zero);
             },
-            child: Text('show notification with barrier'),
+            child: const Text('show notification with barrier'),
           )
         ])
       ],
@@ -158,8 +158,7 @@ class _Section extends StatelessWidget {
 
   final List<Widget> children;
 
-  const _Section({Key? key, required this.title, required this.children})
-      : super(key: key);
+  const _Section({required this.title, required this.children});
 
   @override
   Widget build(BuildContext context) {
@@ -168,7 +167,7 @@ class _Section extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: <Widget>[
-          SizedBox(height: 16),
+          const SizedBox(height: 16),
           _Title(title: title),
           Wrap(spacing: 8, children: children),
         ],
@@ -180,7 +179,7 @@ class _Section extends StatelessWidget {
 class _Title extends StatelessWidget {
   final String title;
 
-  const _Title({Key? key, required this.title}) : super(key: key);
+  const _Title({super.key, required this.title});
 
   @override
   Widget build(BuildContext context) {
@@ -188,7 +187,7 @@ class _Title extends StatelessWidget {
       margin: const EdgeInsets.only(left: 16, top: 10, bottom: 8),
       child: Text(
         title,
-        style: TextStyle(fontWeight: FontWeight.bold, fontSize: 17),
+        style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 17),
       ),
     );
   }
