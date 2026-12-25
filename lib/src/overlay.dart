@@ -4,7 +4,7 @@ import 'package:async/async.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/widgets.dart';
-import 'package:overlay_support/overlay_support.dart';
+import 'package:overlay_support_ce/overlay_support.dart';
 
 import 'overlay_keys.dart';
 import 'overlay_state_finder.dart';

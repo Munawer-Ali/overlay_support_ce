@@ -1,7 +1,7 @@
 import 'dart:collection';
 
 import 'package:flutter/material.dart';
-import 'package:overlay_support/overlay_support.dart';
+import 'package:overlay_support_ce/overlay_support.dart';
 
 final GlobalKey<OverlaySupportState> _keyFinder =
     GlobalKey(debugLabel: 'overlay_support');

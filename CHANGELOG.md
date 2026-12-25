@@ -1,3 +1,11 @@
+## 2.3.0
+
+First release as `overlay_support_ce`, a maintained fork of `overlay_support` 2.1.0.
+
+* Builds on current Flutter, requires Dart 3.1 (#95 by @must-david).
+* New `OverlaySupportEntry.isShowing`.
+* Lint fixes (super parameters).
+
 # Change Log
 
 ## 2.1.0

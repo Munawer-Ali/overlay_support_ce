@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:overlay_support/src/overlay.dart';
-import 'package:overlay_support/src/theme.dart';
+import 'package:overlay_support_ce/src/overlay.dart';
+import 'package:overlay_support_ce/src/theme.dart';
 
 class Toast {
   Toast._private();

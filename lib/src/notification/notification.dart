@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/widgets.dart';
-import 'package:overlay_support/overlay_support.dart';
+import 'package:overlay_support_ce/overlay_support.dart';
 
 /// A notification show in front of screen and shown at the top.
 class TopSlideNotification extends StatelessWidget {

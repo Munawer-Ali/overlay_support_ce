@@ -1,6 +1,6 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:overlay_support/overlay_support.dart';
+import 'package:overlay_support_ce/overlay_support.dart';
 
 import 'pages/page_main.dart';
 import 'pages/page_multi_overlay_support.dart';

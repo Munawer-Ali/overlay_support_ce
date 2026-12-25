@@ -10,7 +10,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  overlay_support:
+  overlay_support_ce:
     path: ../
 
   cupertino_icons: ^1.0.8

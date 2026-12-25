@@ -1,7 +1,14 @@
-name: overlay_support
-description: provider support for overlay, easy to build toast and internal notification
-version: 2.2.3
-homepage: https://github.com/boyan01/overlay_support
+name: overlay_support_ce
+description: >-
+  Maintained fork of overlay_support. In-app notifications, toasts and custom overlays for Flutter, shown without a BuildContext.
+version: 2.3.0
+repository: https://github.com/Munawer-Ali/overlay_support_ce
+issue_tracker: https://github.com/Munawer-Ali/overlay_support_ce/issues
+topics:
+  - notification
+  - toast
+  - overlay
+  - snackbar
 
 environment:
   sdk: ">=3.1.2 <4.0.0"
