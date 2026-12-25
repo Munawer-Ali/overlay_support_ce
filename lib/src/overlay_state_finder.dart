@@ -48,11 +48,11 @@ class OverlaySupport extends StatelessWidget {
   final bool global;
 
   const OverlaySupport({
-    Key? key,
+    super.key,
     required this.child,
     this.toastTheme,
     this.global = true,
-  }) : super(key: key);
+  });
 
   const OverlaySupport.global({
     Key? key,

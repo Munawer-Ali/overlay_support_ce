@@ -42,6 +42,12 @@ abstract class OverlaySupportEntry {
   void dismiss({bool animate = true});
 
   Future get dismissed;
+
+  /// Whether this overlay is on screen and has not been dismissed yet.
+  ///
+  /// Becomes false as soon as [dismiss] is called, even while the hide
+  /// animation is still running.
+  bool get isShowing;
 }
 
 /// [OverlaySupportEntry] represent a overlay popup by [showOverlay].
@@ -66,6 +72,9 @@ class _OverlaySupportEntryImpl implements OverlaySupportEntry {
 
   @override
   Future get dismissed => _dismissedCompleter.future;
+
+  @override
+  bool get isShowing => !_dismissScheduled && !_dismissed;
 
   // OverlayEntry has been scheduled to dismiss,
   // indicate OverlayEntry is hiding or already remove from Overlay
@@ -133,4 +142,7 @@ class _OverlaySupportEntryEmpty implements OverlaySupportEntry {
 
   @override
   Future get dismissed => Future.value(null);
+
+  @override
+  bool get isShowing => false;
 }
