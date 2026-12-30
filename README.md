@@ -4,7 +4,7 @@
 
 A maintained fork of [overlay_support](https://pub.dev/packages/overlay_support) by boyan01, which has not been released since 2022. Same API.
 
-**Switching from overlay_support:** change the dependency to `overlay_support_ce: ^2.3.2` and imports to `package:overlay_support_ce/overlay_support.dart`.
+**Switching from overlay_support:** change the dependency to `overlay_support_ce: ^2.3.3` and imports to `package:overlay_support_ce/overlay_support.dart`.
 
 **What's new in this fork**
 - Builds on current Flutter, Dart 3 (#95 by @must-david)
@@ -14,6 +14,8 @@ A maintained fork of [overlay_support](https://pub.dev/packages/overlay_support)
 Provider support for `overlay`, make it easy to build **toast** and **In-App notification**.
 
 **this library support ALL platform**
+
+<img src="https://raw.githubusercontent.com/Munawer-Ali/overlay_support_ce/main/screenshots/overlay_support.png" width="360" alt="In-app notification shown with showSimpleNotification" />
 
 ## Interaction
 

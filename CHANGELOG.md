@@ -1,3 +1,7 @@
+## 2.3.3
+
+* Screenshot on pub.dev and in the README, topics for pub.dev search.
+
 ## 2.3.2
 
 * No `package:flutter/cupertino.dart` import (deprecated on newer Flutter), typed `==` operators.

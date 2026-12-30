@@ -1,7 +1,7 @@
 name: overlay_support_ce
 description: >-
   Maintained fork of overlay_support. In-app notifications, toasts and custom overlays for Flutter, shown without a BuildContext.
-version: 2.3.2
+version: 2.3.3
 repository: https://github.com/Munawer-Ali/overlay_support_ce
 issue_tracker: https://github.com/Munawer-Ali/overlay_support_ce/issues
 topics:
@@ -9,6 +9,7 @@ topics:
   - toast
   - overlay
   - snackbar
+  - ui
 
 environment:
   sdk: ">=3.1.2 <4.0.0"
@@ -29,3 +30,7 @@ flutter:
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
+
+screenshots:
+  - description: 'In-app notification shown with showSimpleNotification'
+    path: screenshots/overlay_support.png
