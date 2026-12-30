@@ -32,7 +32,7 @@ class ModalKey<T> extends ValueKey<T> {
   ModalKey(super.value);
 
   @override
-  bool operator ==(other) {
+  bool operator ==(Object other) {
     return other is ModalKey<T> && value == other.value;
   }
 
@@ -62,7 +62,7 @@ class TransientKey<T> extends ValueKey<T> {
   const TransientKey(super.value);
 
   @override
-  bool operator ==(other) {
+  bool operator ==(Object other) {
     return other is TransientKey<T> && value == other.value;
   }
 

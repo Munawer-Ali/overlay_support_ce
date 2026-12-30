@@ -1,3 +1,7 @@
+## 2.3.2
+
+* No `package:flutter/cupertino.dart` import (deprecated on newer Flutter), typed `==` operators.
+
 ## 2.3.1
 
 * Imports `package:flutter/widgets.dart` wherever Material isn't needed, so the package analyzes cleanly on Flutter 3.47+ (Material moving to `material_ui`) and still supports older Flutter versions.
